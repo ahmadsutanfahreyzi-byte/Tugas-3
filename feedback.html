@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+          <h2>Feedback</h2>
+          <p>
+            Berikan feedback anda untuk kemajuan website ini
+          </p>
+        </div>
+  <nav class="navbar">
+  <ul>
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="biodata.html">Biodata</a></li>
+    <li><a href="jadwal.html">Jadwal</a></li>
+    <li><a href="galeri.html">Galeri</a></li>
+    <li><a href="feedback.html">Feedback</a></li>
+  </ul>
+</nav>
+    </header>
+    <div class="content">
+        <section class="card">
+            <h2><span class="highlight"></span> Feedback</h2> 
+            <br>
+            <h4>Silahkan isi beberapa forum di bawah ini!!</h4>
+            <form action="#" method="post">
+                <label for="name">Nama (isi nama anda):</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+                
+                <label for="email">Email(isi Email anda):</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+                
+                <div>
+              <p><b>Jenis Kelamin</b></p>
+              <input type="radio" name="jenis_kelamin" id="inputLanang">
+              <label for="inputLanang">Laki</label>
+              <input type="radio" name="jenis_kelamin" id="inputWedok">   
+              <label for="inputWedok">Bini</label>
+              <input type="radio" name="jenis_kelamin" id="inputMarjul">   
+              <label for="inputMarjul">Mrjul</label>
+            </div>
+            <br>
+            <div>
+                <p><b>Hobi/Minat</b></p>
+                <input type="checkBox" name="hobi" id="inputMancing"/>
+                <label for="inputMancing">Mancing</label>
+                <input type="checkBox" name="hobi" id="inputTuru"/>
+                <label for="inputTuru">Turu</label>
+                <input type="checkbox" name="hobi" id="inputFutsal"/>
+                <label for="inputFutsal">Futsal</label>
+                <input type="checkbox" name="hobi" id="inputAnime"/>
+                <label for="inputAnime">Anime</label>
+            </div>
+            <br>
+            <div>
+              <br>
+                <label for="inputAsal"><b>Asal Daerah</b></label>
+                <!--tips shortcut: select>opition4-->
+                <select name="asal_daerah" id=""> 
+                  <option value="JKT">Jakarta</option>
+                  <option value="PRWJ">Purwerjo</option>
+                  <option value="YGYKRT">Yogyakarta</option>
+                  <option value="PB">Pelanet bekasi</option>
+                  <option value="ARB">Arab</option>
+                  <option value="RSA">Russia</option>
+                  <option value="SRBY">Surabaya</option>
+                  <option value="BYLI">Boyolali</option>
+                  <option value="BNGK">Bangka</option>
+                </select>
+            </div>
+            <br> <br>
+
+                <div class="grid">
+                    <button type="reset">Batalkan</button>
+                    <button type="submit">Kirim</button>
+                  </div>
+            </form>
+        </section>
+      
+    </div>
+</body>
+</html>
